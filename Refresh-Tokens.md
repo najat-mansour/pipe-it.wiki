@@ -1,6 +1,6 @@
 ### <mark>Refresh Token</mark>
 * **URL**: `POST /refresh-tokens/refresh`
-* **Headers:**
+* **Request Headers:**
     * `Authorization` (string, required): Bearer Refresh Token
 * **Request Body**: None
 * **Responses:**
@@ -19,7 +19,7 @@
 
 ### <mark>Revoke Token</mark>
 * **URL**: `POST /refresh-tokens/revoke`
-* **Headers:**
+* **Request Headers:**
     * `Authorization` (string, required): Bearer Refresh Token
 * **Request Body**: None
 * **Responses:**
