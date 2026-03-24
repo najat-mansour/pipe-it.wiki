@@ -199,10 +199,10 @@ Payload isn't required
 ##### WEATHER-QUERY Action:
 ```json 
 {
-    temperature: 14;
-    weather: "Rainy";
-    windSpeed: 4.3;
-    snow: 0;
+    "temperature": 14;
+    "weather": "Rainy";
+    "windSpeed": 4.3;
+    "snow": 0;
 }
 ```
 ##### TODAY-MATCHES Action:
