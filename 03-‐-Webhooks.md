@@ -35,6 +35,11 @@
     * 400 Bad Request
     ```json
     {
+        "error": "Source is already found!"
+    }
+    ```
+    ```json
+    {
         "error": "Allowed actions are: SUMMARIZATION, TRANSLATION, WEATHER-QUERY and TODAY-MATCHES!"
     }
     ```
@@ -156,6 +161,11 @@
     }
     ```
     * 400 Bad Request
+    ```json
+    {
+        "error": "Source is already found!"
+    }
+    ```
     ```json
     {
         "error": "Allowed actions are: SUMMARIZATION, TRANSLATION, WEATHER-QUERY and TODAY-MATCHES!"
