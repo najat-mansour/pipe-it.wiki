@@ -133,7 +133,7 @@
     "password": "Najat12003#"
 }
 ```
-> All the fields are optional.
+> All the fields in the request body are optional.
 * **Responses:**
     * 200 OK
     ```json 
