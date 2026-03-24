@@ -1,4 +1,4 @@
-### Create User (Register)
+### <mark>Create User (Register)</mark>
 * **URL**: `POST /users/`
 * **Request Body:**
 ```json
@@ -133,7 +133,7 @@
     "password": "Najat12003#"
 }
 ```
->[!NOTE] All the fields are optional.
+> All the fields are optional.
 * **Responses:**
     * 200 OK
     ```json 
