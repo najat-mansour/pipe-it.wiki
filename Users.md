@@ -1,5 +1,3 @@
-# Users 
-
 ### Create User (Register)
 * **URL**: `POST /users/`
 * **Request Body:**
