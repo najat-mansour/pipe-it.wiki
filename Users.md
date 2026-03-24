@@ -38,7 +38,7 @@
     }
     ```
     
-### Login 
+### <mark>Login</mark> 
 * **URL**: `POST /users/login`
 * **Request Body:**
 ```json
@@ -71,7 +71,7 @@
         "error": "Wrong password!"
     }
     ```
-### Get All Users
+### <mark>Get All Users</mark>
 * **URL**: `GET /users/`
 * **Request Body**: None
 * **Responses:**
@@ -94,7 +94,7 @@
     }
     ```
 
-### Get User By ID
+### <mark>Get User By ID</mark>
 * **URL**: `GET /users/:id`
 * **Params:**
     * `id` (string, required): The unique identifier of the user
@@ -117,7 +117,7 @@
     }
     ```
 
-### Update User 
+### <mark>Update User</mark> 
 * **URL**: `PATCH /users/:id`
 * **Params:**
     * `id` (string, required): The unique identifier of the user
@@ -183,7 +183,7 @@
     }
     ```
     
-### Forget Password
+### <mark>Forget Password</mark>
 * **URL**: `POST /users/`
 * **Request Body:**
 ```json
@@ -214,7 +214,7 @@
     }
     ```
     
-### Delete User
+### <mark>Delete User</mark>
 * **URL**: `DELETE /users/:id`
 * **Params:**
     * `id` (string, required): The unique identifier of the user
